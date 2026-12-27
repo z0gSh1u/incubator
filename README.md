@@ -14,4 +14,5 @@ This is the collection of some small repositories or code snippets.
 | [socketio-demo](./socketio-demo)                   | Demo of socket.io usage                          |
 | [starbacks](./starbacks)                           | Semantic search skills for GitHub starred repos  |
 | [testit](./testit)                                 | Software testing course project                  |
+| [usual-powers](./usual-powers)                       | Reusable skills for coding agents               |
 | [wscrab](./wscrab)                                 | Rust implementation of wscat subset              |

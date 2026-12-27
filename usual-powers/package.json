@@ -1,0 +1,15 @@
+{
+  "name": "usual-powers",
+  "version": "0.1.0",
+  "description": "A collection of reusable agent skills.",
+  "type": "module",
+  "main": ".opencode/plugins/usual-powers.js",
+  "keywords": [
+    "skills",
+    "agents",
+    "claude-code",
+    "codex",
+    "opencode"
+  ],
+  "license": "MIT"
+}
